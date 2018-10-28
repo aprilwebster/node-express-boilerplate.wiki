@@ -18,3 +18,10 @@ Resource: https://eslint.org/docs/user-guide/getting-started
 
 ### 4. Test your lint setup
 - navigate to your node project and from CL run `npm run lint`
+
+### 5. Configuring eslint
+https://eslint.org/docs/user-guide/configuring
+- specify what environments (https://eslint.org/docs/user-guide/configuring#specifying-environments)
+   - es6 - enable all ECMAScript 6 features except for modules (this automatically sets the ecmaVersion parser option to 6).
+   - mocha, jasmine, jest - adds all of the Mocha/Jasmin/Jest testing global variables.
+   - browser - browser global variables
