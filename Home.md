@@ -42,6 +42,7 @@ https://eslint.org/docs/rules/no-console
 ## pre-commit
 https://www.npmjs.com/package/pre-commit
 You can still force a commit by telling git to skip the pre-commit hooks by simply committing using --no-verify.
+It will ensure that your npm test (or other specified scripts) passes before you can commit your changes. This all conveniently configured in your package.json.
 
 ## logging with winston
 - winston provides support for general-purpose logging
