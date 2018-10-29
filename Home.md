@@ -41,6 +41,7 @@ https://eslint.org/docs/rules/no-console
 
 ## pre-commit
 https://www.npmjs.com/package/pre-commit
+You can still force a commit by telling git to skip the pre-commit hooks by simply committing using --no-verify.
 
 ## logging with winston
 - winston provides support for general-purpose logging
