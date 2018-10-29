@@ -41,5 +41,8 @@ https://eslint.org/docs/rules/no-console
 https://www.npmjs.com/package/pre-commit
 
 ## logging with winston
+- winston provides support for general-purpose logging
+https://www.digitalocean.com/community/tutorials/how-to-use-winston-to-log-node-js-applications
 
 ## logging with morgan
+- morgan provides support for http request logging
