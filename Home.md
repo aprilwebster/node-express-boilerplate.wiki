@@ -39,3 +39,7 @@ https://eslint.org/docs/rules/no-console
 
 ## pre-commit
 https://www.npmjs.com/package/pre-commit
+
+## logging with winston
+
+## logging with morgan
