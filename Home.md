@@ -1,4 +1,6 @@
-Welcome to the node-express-boilerplate wiki!
+## Node
+
+## Express
 
 ## Linting
 
