@@ -1,6 +1,6 @@
 Welcome to the node-express-boilerplate wiki!
 
-Linting
+## Linting
 
 Resource: https://eslint.org/docs/user-guide/getting-started
 
@@ -34,3 +34,6 @@ https://eslint.org/docs/rules/no-console
     "no-console": "warn"
 }
 ```
+
+## pre-commit
+https://www.npmjs.com/package/pre-commit
