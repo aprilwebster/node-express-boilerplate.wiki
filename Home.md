@@ -25,3 +25,6 @@ https://eslint.org/docs/user-guide/configuring
    - es6 - enable all ECMAScript 6 features except for modules (this automatically sets the ecmaVersion parser option to 6).
    - mocha, jasmine, jest - adds all of the Mocha/Jasmin/Jest testing global variables.
    - browser - browser global variables
+
+
+If you’re using Node.js, however, console is used to output information to the user and so is not strictly used for debugging purposes. If you are developing for Node.js then you most likely do not want this rule enabled.
