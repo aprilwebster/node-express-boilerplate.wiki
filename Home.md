@@ -28,3 +28,9 @@ https://eslint.org/docs/user-guide/configuring
 
 The "extends": "eslint:recommended" property in a configuration file enables the `no-console` rule.
 If you’re using Node.js, however, console is used to output information to the user and so is not strictly used for debugging purposes. If you are developing for Node.js then you most likely do not want the `no-console` rule enabled.
+https://eslint.org/docs/rules/no-console
+```
+"rules": {
+    "no-console": "warn"
+}
+```
